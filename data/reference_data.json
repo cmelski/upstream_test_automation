@@ -1,0 +1,14 @@
+{
+  "reference_data": {
+    "symbols": [
+      "MSOF",
+      "AAPL",
+      "GOOG",
+      "AMZN"
+    ],
+    "valid_price_ranges": {
+      "MSOF": "50,100",
+      "AAPL": "150,200"
+    }
+  }
+}
